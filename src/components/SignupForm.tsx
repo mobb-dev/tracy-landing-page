@@ -47,7 +47,7 @@ export function SignupForm({ forwardRef }: SignupFormProps) {
             id="hubspot-form"
             className="hs-form-frame" 
             data-region="na1" 
-            data-form-id="cfb5ddc0-6745-40ee-9a58-9ac551591ff1" 
+            data-form-id="1c634bcd-91dd-4dab-9dff-138165c93023" 
             data-portal-id="21015314"
           ></div>
         </motion.div>
