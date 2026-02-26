@@ -47,7 +47,7 @@ export function Footer() {
                 whileHover={{ y: -5 }}
               >
                 {idx === 0 ? (
-                  <img src="/mobb_logo_white copy.svg" alt="Mobb" className="w-16 h-16 mb-6 group-hover:scale-110 transition-transform" />
+                  <img src="/mobb_logo_white.svg" alt="Mobb" className="w-16 h-16 mb-6 group-hover:scale-110 transition-transform" />
                 ) : (
                   <Icon className="w-16 h-16 mb-6 text-white group-hover:scale-110 transition-transform" />
                 )}
