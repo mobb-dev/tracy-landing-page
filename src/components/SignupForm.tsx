@@ -16,27 +16,6 @@ export function SignupForm({ forwardRef }: SignupFormProps) {
     >
       <div className="max-w-2xl mx-auto">
         <motion.div
-          className="text-center mb-12"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.3 }}
-          variants={staggerContainer}
-        >
-          <motion.h2
-            className="text-4xl md:text-5xl font-bold text-gray-900 mb-4"
-            variants={fadeInUp}
-          >
-            Get early access
-          </motion.h2>
-          <motion.p
-            className="text-lg text-gray-600"
-            variants={fadeInUp}
-          >
-            Limited spots available
-          </motion.p>
-        </motion.div>
-
-        <motion.div
           className="bg-white rounded-lg border border-gray-200 shadow-sm p-8"
           initial="hidden"
           whileInView="visible"
