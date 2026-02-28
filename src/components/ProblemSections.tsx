@@ -327,7 +327,7 @@ export function ProblemSections() {
                     </ul>
                   </div>
 
-                  <a href="#" className="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 text-base font-medium transition-colors">
+                  <a href="https://mobb.ai" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 text-base font-medium transition-colors">
                     View results in Mobb
                     <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
